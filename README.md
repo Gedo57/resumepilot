@@ -4,6 +4,10 @@ ResumePilot is a portfolio-ready AI Resume Builder SaaS frontend built with Reac
 
 The project demonstrates a complete SaaS-style product experience: marketing pages, pricing, authentication UI, a resume builder workflow, live resume preview, client-side export, templates, dashboard screens, and dark/light mode support.
 
+
+## Live Demo
+
+[View Live Demo](https://resumepilot-lemon.vercel.app)
 ---
 
 ## Key Features
